@@ -1,0 +1,20 @@
+[
+  { "model": "Camry", "price": 28000, "type": "Sedan", "fuel": "Gas", "mpg": 34, "passengers": 5,
+    "access": { "seatHeight": "medium", "doors": "standard", "cargo": "medium", "ramp": false, "lift": false, "thirdRow": false } },
+  { "model": "Corolla", "price": 22000, "type": "Sedan", "fuel": "Gas", "mpg": 33, "passengers": 5,
+    "access": { "seatHeight": "low", "doors": "standard", "cargo": "medium", "ramp": false, "lift": false, "thirdRow": false } },
+  { "model": "RAV4", "price": 29000, "type": "SUV", "fuel": "Gas", "mpg": 30, "passengers": 5,
+    "access": { "seatHeight": "high", "doors": "wide", "cargo": "long", "ramp": true, "lift": true, "thirdRow": false } },
+  { "model": "RAV4 Hybrid", "price": 32500, "type": "SUV", "fuel": "Hybrid", "mpg": 40, "passengers": 5,
+    "access": { "seatHeight": "high", "doors": "wide", "cargo": "long", "ramp": true, "lift": true, "thirdRow": false } },
+  { "model": "Highlander", "price": 39000, "type": "SUV", "fuel": "Gas", "mpg": 28, "passengers": 7,
+    "access": { "seatHeight": "high", "doors": "wide", "cargo": "long", "ramp": true, "lift": true, "thirdRow": true } },
+  { "model": "Tacoma", "price": 33000, "type": "Truck", "fuel": "Gas", "mpg": 21, "passengers": 5,
+    "access": { "seatHeight": "high", "doors": "wide", "cargo": "long", "ramp": true, "lift": false, "thirdRow": false } },
+  { "model": "Prius", "price": 27000, "type": "Hatchback", "fuel": "Hybrid", "mpg": 55, "passengers": 5,
+    "access": { "seatHeight": "low", "doors": "standard", "cargo": "long", "ramp": false, "lift": false, "thirdRow": false } },
+  { "model": "Corolla Cross", "price": 25000, "type": "SUV", "fuel": "Gas", "mpg": 30, "passengers": 5,
+    "access": { "seatHeight": "medium", "doors": "wide", "cargo": "medium", "ramp": true, "lift": false, "thirdRow": false } },
+  { "model": "Corolla Cross Hybrid", "price": 28000, "type": "SUV", "fuel": "Hybrid", "mpg": 42, "passengers": 5,
+    "access": { "seatHeight": "medium", "doors": "wide", "cargo": "medium", "ramp": true, "lift": false, "thirdRow": false } }
+]
